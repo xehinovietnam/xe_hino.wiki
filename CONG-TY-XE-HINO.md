@@ -1,0 +1,12 @@
+* "Xin kính chào quý khách hàng thân thiết của Hino Motor Việt Nam!
+* Dòng xe tải Hino hiện nay được sự tín nhiệm của nhiều Doanh nghiệp, cá nhân khắp mọi miền tổ Quốc với những tính năng ưu Việt mà mỗi dòng xe Hino mang đến đã làm hài lòng rất nhiều khách hàng, kể cả những vị khách hàng khó tính nhất.
+* Trong khâu vận chuyển hàng hóa, hàng hải, dịch vụ bưu chính, ngành logistic…  cần có một dòng xe tải với kết cấu vừng chắc, công nghệ tiên tiến. Là người bạn đồng hành đáng tin cậy của con người trên mọi nẻo đường để có thể mang những giá trị lợi ích đến cho người dân vùng đồng bằng hay nơi vùng cao xa xôi – nơi đại dương xanh vẫy gọi. Xe tải Hino là một trong những gợi ý hàng đầu dành cho bạn bởi được sản xuất từ công nghệ tiên tiến của Nhật Bản đem đến một dòng xe với kiểu dáng đẹp mắt, động cơ mạnh mẽ với độ bền cao.
+* Hino Motor Việt Nam được phân bố hầu khắp các tỉnh thành trên cả nước, với những đại ký, showroom được bố trí bắt mắt, độc đáo với số lượng xe phong phú giúp quý khách hàng có cái nhìn tổng quan, sâu sắc về từng chi tiết của mỗi dòng xe. Bên cạnh đó đội ngũ nhân viên tại Hino với tinh thần làm việc không ngừng nghỉ, luôn luôn cố gắng làm mọi thứ để biến ước mơ thành hiện thực. Xe tải Hino ra đời là do nguồn sáng tạo phong phú và không ngừng cải tiến qua nhiều phiên bản khác nhau, với tốc độ làm việc nhanh chóng của các kỹ sư, nhà thiết kế hàng đầu đã tạo nên một tập thể khăng khít, gắn bó và thấu hiểu nhau từ đó mang lại chất lượng sản phẩm tốt nhất đến tay khách hàng.
+* Chính sách bảo hành, hậu mãi sau khi mua hàng được chúng tôi đẩy mạnh một cách tối đa, bởi hơn ai hết chúng tôi hiểu được tầm quan trọng của việc chăm sóc khách hàng là một yếu tố quyết định trong việc truyền thông, đẩy mạnh sản phẩm ra bên ngoài thị trường. Hãy đến với Hino Motor Việt Nam ngay từ hôm nay để được tư vấn một cách nhiệt tình chu đáo nhất. Chúng tôi luôn dựa trên đặc điểm, tính chất công việc, nguồn kinh phí của quý khách hàng để đưa ra những dòng xe phù hợp nhất với quý Doanh nghiệp và khách hàng thân thương. 
+* Hợp tác để cùng phát triển là một trong những phương châm mà chúng tôi hướng đến từ hôm nay và mãi mãi về sau!
+Xem them : [xe hino đẹp nhất 2018](http://xehinovietnam.com.vn)
+
+
+
+					
+						
